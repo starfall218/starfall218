@@ -12,7 +12,7 @@
 
 ### about me
 
-I build software the way I approach most problems — figure out who's actually hurting, then go make the thing that fixes it. Started at 5 years ago trying to a website. Got curious on what runs behind the apps everyone uses, and never really stopped.
+I build software the way I approach most problems — figure out who's actually hurting, then go make the thing that fixes it. Started at 5 years ago trying to a website. Got curious about what runs behind the apps everyone uses, and never really stopped.
 
 Right now I'm in the ADSE program at Aptech and studying Economics at the University of Ibadan, which is a weirder combination than it sounds — economics is basically "why are we where we are and how do we use what we have to dominate," and that's the same question I'm asking every time I sit down to build.
 
